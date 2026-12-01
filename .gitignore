@@ -27,3 +27,8 @@ dist-ssr
 .superpowers/
 NOTES.local.md
 docs/
+
+# NotebookLM skill: Google session cookies and venv (never commit)
+.claude/skills/notebooklm/data/
+.claude/skills/notebooklm/.venv/
+.claude/skills/notebooklm/.env
